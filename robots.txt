@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://anthoniesavage52-dev.github.io/quickquote-hub/sitemap.xml
